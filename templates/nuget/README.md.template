@@ -1,0 +1,19 @@
+# {{PackageId}}
+
+{{Description}}
+
+Generated from TypeScript by **typescript-dotnet**. Package version `{{Version}}`.
+
+## Usage
+
+```csharp
+using {{Namespace}};
+using TypeScript.NET.Runtime.Jint;
+
+using var runtime = new JintJsRuntime();
+var lib = new {{ModuleName}}(runtime);
+// Call the generated, strongly-typed methods on `lib`.
+```
+
+The binding depends only on the `IJsRuntime` abstraction, so you can swap the Jint runtime for the
+Node or WebView runtime without regenerating.

@@ -1,0 +1,37 @@
+<Solution>
+  <Folder Name="/generators/">
+    <Project Path="generators/TypeScript.NET.Generator.CSharp/TypeScript.NET.Generator.CSharp.csproj" />
+    <Project Path="generators/TypeScript.NET.Generator.FSharp/TypeScript.NET.Generator.FSharp.csproj" />
+    <Project Path="generators/TypeScript.NET.Generator.Markdown/TypeScript.NET.Generator.Markdown.csproj" />
+  </Folder>
+  <Folder Name="/runtimes/">
+    <Project Path="runtimes/TypeScript.NET.Runtime.Jint/TypeScript.NET.Runtime.Jint.csproj" />
+    <Project Path="runtimes/TypeScript.NET.Runtime.Node/TypeScript.NET.Runtime.Node.csproj" />
+    <Project Path="runtimes/TypeScript.NET.Runtime.WebView/TypeScript.NET.Runtime.WebView.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TypeScript.NET.Abstractions/TypeScript.NET.Abstractions.csproj" />
+    <Project Path="src/TypeScript.NET.Bundler/TypeScript.NET.Bundler.csproj" />
+    <Project Path="src/TypeScript.NET.Cli/TypeScript.NET.Cli.csproj" />
+    <Project Path="src/TypeScript.NET.CodeGeneration/TypeScript.NET.CodeGeneration.csproj" />
+    <Project Path="src/TypeScript.NET.Compiler/TypeScript.NET.Compiler.csproj" />
+    <Project Path="src/TypeScript.NET.Core/TypeScript.NET.Core.csproj" />
+    <Project Path="src/TypeScript.NET.IR/TypeScript.NET.IR.csproj" />
+    <Project Path="src/TypeScript.NET.Packaging/TypeScript.NET.Packaging.csproj" />
+    <Project Path="src/TypeScript.NET.Plugins/TypeScript.NET.Plugins.csproj" />
+    <Project Path="src/TypeScript.NET.Runtime/TypeScript.NET.Runtime.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Generator/">
+    <Project Path="tests/Generator/TypeScript.NET.Tests.Generator.csproj" />
+  </Folder>
+  <Folder Name="/tests/Integration/">
+    <Project Path="tests/Integration/TypeScript.NET.Tests.Integration.csproj" />
+  </Folder>
+  <Folder Name="/tests/Runtime/">
+    <Project Path="tests/Runtime/TypeScript.NET.Tests.Runtime.csproj" />
+  </Folder>
+  <Folder Name="/tests/Unit/">
+    <Project Path="tests/Unit/TypeScript.NET.Tests.Unit.csproj" />
+  </Folder>
+</Solution>

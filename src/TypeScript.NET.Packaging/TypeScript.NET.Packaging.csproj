@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\templates\csproj\library.csproj.template" LogicalName="library.csproj.template" />
+    <EmbeddedResource Include="..\..\templates\nuget\README.md.template" LogicalName="README.md.template" />
+    <EmbeddedResource Include="..\..\templates\runtime\Program.cs.template" LogicalName="Program.cs.template" />
+  </ItemGroup>
+
+</Project>

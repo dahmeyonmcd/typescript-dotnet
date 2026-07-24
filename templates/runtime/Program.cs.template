@@ -1,0 +1,8 @@
+using {{Namespace}};
+using TypeScript.NET.Runtime.Jint;
+
+// Minimal host demonstrating the generated {{ModuleName}} binding.
+using var runtime = new JintJsRuntime();
+var lib = new {{ModuleName}}(runtime);
+
+Console.WriteLine("Loaded {{ModuleName}}. Call its generated methods on `lib`.");
