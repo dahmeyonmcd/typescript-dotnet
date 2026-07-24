@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>tsnet</AssemblyName>
+    <RootNamespace>TypeScript.NET.Cli</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TypeScript.NET.IR\TypeScript.NET.IR.csproj" />
+    <ProjectReference Include="..\TypeScript.NET.Core\TypeScript.NET.Core.csproj" />
+    <ProjectReference Include="..\TypeScript.NET.CodeGeneration\TypeScript.NET.CodeGeneration.csproj" />
+    <ProjectReference Include="..\TypeScript.NET.Compiler\TypeScript.NET.Compiler.csproj" />
+    <ProjectReference Include="..\TypeScript.NET.Plugins\TypeScript.NET.Plugins.csproj" />
+    <ProjectReference Include="..\TypeScript.NET.Packaging\TypeScript.NET.Packaging.csproj" />
+    <ProjectReference Include="..\..\runtimes\TypeScript.NET.Runtime.Jint\TypeScript.NET.Runtime.Jint.csproj" />
+    <ProjectReference Include="..\..\runtimes\TypeScript.NET.Runtime.Node\TypeScript.NET.Runtime.Node.csproj" />
+  </ItemGroup>
+
+</Project>
